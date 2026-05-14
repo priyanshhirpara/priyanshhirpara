@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hey there! 👋
 
-<!--
-**priyanshhirpara/priyanshhirpara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Priyansh, a backend developer from India.
 
-Here are some ideas to get you started:
+I mainly work on backend systems, APIs, trading bots, and AI-powered applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of my projects are built using FastAPI, Django, SQL, and automation-focused architectures.
+
+Currently learning system design, AI/ML, and full-stack development.
+
+Everything I build is focused on scalability, automation, and real-world use cases.
+
+---
+
+### Tools & Tech
+
+- Python, FastAPI, Django
+- SQL, PostgreSQL, MongoDB
+- React, Next.js, Tailwind CSS
+- REST APIs & Automation Systems
+- Trading Bot Development
+
+---
+
+### A Bit About Me
+
+- ⚡ I enjoy building automation systems
+- 📈 Interested in trading and AI
+- 🚗 I like vintage cars
+- 🎬 Movies + tech content
+- 🧠 Always learning new things
